@@ -4689,3 +4689,39 @@ https://www.jumptrading.com/careers	2026-11-22	Jump Trading	(FAANG+BigTech+Quant
 2026-12-04	HRT	https://www.hudsonrivertrading.com/student-opportunities	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_221 SWE C++/Python rolling stable)	dedup_221
 2026-12-04	Jump Trading	https://jumptrading.com/careers	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_266/268 Data Eng stable; dedup_266/229 SWE stable)	dedup_268
 2026-12-04	Twitch	https://job-boards.greenhouse.io/twitch	(Amazon subsidiary bonus scan)	new_find: job_8174019002 Undergrad SWE Intern Winter2027_grad=no_match_grad (George Jun 2028); Spring 2028 track reported by Extern Nov-11-2026 but job_ID unconfirmed; check greenhouse.io/twitch directly for 2028-grad listing	check_pending
+2026-12-04	Anthropic	https://boards-api.greenhouse.io/v1/boards/anthropic/jobs	(AI+DevTools scan 2026-12-04)	no_new (dedup_280 Fellows stable; dedup_93 tracked; no Summer 2027 SWE intern found; Greenhouse API blocked, used WebSearch)	dedup_280
+2026-12-04	xAI	https://job-boards.greenhouse.io/xai	(AI+DevTools scan 2026-12-04)	no_new (dedup_285 tracked at 4.0/5; new listings job_5255111007/5252108007 show $30-40/hr for undergrad=$34/hr junior/senior — below $40 target; logged no_match_comp_below_40)	dedup_285
+2026-12-04	Character AI	https://jobs.ashbyhq.com/character	(AI+DevTools scan 2026-12-04)	no_new (no formal intern program confirmed; Ashby blocked, used WebSearch)	N/A
+2026-12-04	Together AI	https://jobs.ashbyhq.com/together-ai	(AI+DevTools scan 2026-12-04)	no_new (dedup_276 job_5232036007 SF $58-63/hr stable at 4.0/5; Ashby blocked, used WebSearch)	dedup_276
+2026-12-04	Inflection AI	https://inflection.ai/careers	(AI+DevTools scan 2026-12-04)	no_new (dedup_113 tracked; no new intern listings found)	dedup_113
+2026-12-04	AI21 Labs	https://jobs.ai21.com	(AI+DevTools scan 2026-12-04)	no_new (no US intern listings found)	N/A
+2026-12-04	Stability AI	https://stability.ai/careers	(AI+DevTools scan 2026-12-04)	no_new (no intern listings found)	N/A
+2026-12-04	Scale AI	https://scale.com/careers	(AI+DevTools scan 2026-12-04)	no_new (dedup_274 4.0/5 stable; dedup_302 3.0/5 stable; no new intern tracks)	dedup_302
+2026-12-04	Databricks	https://boards-api.greenhouse.io/v1/boards/databricks/jobs	(AI+DevTools scan 2026-12-04)	no_new (dedup_292 3.7/5 stable; Greenhouse API blocked, used WebSearch)	dedup_292
+2026-12-04	Datadog	https://boards-api.greenhouse.io/v1/boards/datadog/jobs	(AI+DevTools scan 2026-12-04)	no_new (dedup_275 3.5/5 stable; new listings job_8114186/8114161 are Paris/Madrid EU — no_match_geo; Greenhouse API blocked, used WebSearch)	dedup_275
+2026-12-04	Arize AI	https://arize.com/careers	(AI+DevTools scan 2026-12-04)	no_new (acquired by Dynatrace Oct 2026; no intern program post-acquisition)	N/A
+2026-12-04	Weaviate	https://weaviate.io/company/careers	(AI+DevTools scan 2026-12-04)	no_new (EU-only roles; no US intern found)	N/A
+2026-12-04	Vercel	https://vercel.com/careers	(AI+DevTools scan 2026-12-04)	no_new (dedup_308 4.3/5 stable; no new intern tracks)	dedup_308
+2026-12-04	GitHub	https://github.com/about/careers	(AI+DevTools scan 2026-12-04)	no_new (no Summer 2027 intern found; 2026 cycle closed; check Jan 2027 for Summer 2027 cycle)	N/A
+2026-12-04	GitLab	https://about.gitlab.com/jobs	(AI+DevTools scan 2026-12-04)	no_new (no formal intern program found)	N/A
+2026-12-04	Replit	https://replit.com/site/careers	(AI+DevTools scan 2026-12-04)	no_new (dedup_260 4.3/5 stable; no new intern tracks)	dedup_260
+2026-12-04	Retool	https://retool.com/careers	(AI+DevTools scan 2026-12-04)	no_new (no formal intern program found)	N/A
+2026-12-04	Supabase	https://supabase.com/careers	(AI+DevTools scan 2026-12-04)	no_new (no intern program found; fully remote distributed team)	N/A
+2026-12-04	Render	https://render.com/careers	(AI+DevTools scan 2026-12-04)	no_new (no intern listings found; small team)	N/A
+2026-12-04	Sourcegraph	https://sourcegraph.com/jobs	(AI+DevTools scan 2026-12-04)	no_new (no formal intern program found; fully remote)	N/A
+2026-12-04	dbt Labs	https://www.getdbt.com/dbt-labs/careers	(AI+DevTools scan 2026-12-04)	no_new (merged with Fivetran; no intern program post-merger)	N/A
+2026-12-04	Postman	https://www.postman.com/company/careers	(AI+DevTools scan 2026-12-04)	no_new (dedup_305 3.8/5 stable; no new intern tracks)	dedup_305
+2026-12-04	OpenAI	https://openai.com/careers	(AI+DevTools scan 2026-12-04)	no_new (Applied Emerging Talent (2027) = full-time new grad $180K+ NOT intern; no Summer 2027 intern found; openai.com blocked used WebSearch)	N/A
+2026-12-04	Cursor/Anysphere	https://jobs.ashbyhq.com/anysphere	(AI+DevTools scan 2026-12-04)	no_new (SDR intern only; no SWE intern found; Ashby blocked, used WebSearch)	N/A
+2026-12-04	Perplexity	https://jobs.ashbyhq.com/perplexity-ai	(AI+DevTools scan 2026-12-04)	no_new (no confirmed US Summer 2027 intern; Ashby blocked, used WebSearch)	N/A
+2026-12-04	Cohere	https://cohere.com/careers	(AI+DevTools scan 2026-12-04)	no_new (Winter 2027 Canada-only intern; no_match_geo for US)	N/A
+2026-12-04	Adept	https://adept.ai/careers	(AI+DevTools scan 2026-12-04)	no_new (acqui-hired by Amazon; no independent intern program)	N/A
+2026-12-04	Modal	https://modal.com/careers	(AI+DevTools scan 2026-12-04)	no_new (PhD ML Research positions only; no_match_level for undergrad)	N/A
+2026-12-04	LangChain	https://www.langchain.com/careers	(AI+DevTools scan 2026-12-04)	no_new (no intern program found; small team)	N/A
+2026-12-04	Pinecone	https://www.pinecone.io/careers	(AI+DevTools scan 2026-12-04)	no_new (no intern listing found)	N/A
+2026-12-04	Linear	https://linear.app/careers	(AI+DevTools scan 2026-12-04)	no_new (no formal intern program found; small distributed team)	N/A
+2026-12-04	Fly.io	https://fly.io/jobs	(AI+DevTools scan 2026-12-04)	no_new (senior-only roles; no_match_level for undergrad intern)	N/A
+2026-12-04	Railway	https://railway.com/careers	(AI+DevTools scan 2026-12-04)	no_new (senior-only roles; no_match_level for undergrad intern)	N/A
+2026-12-04	Mistral	https://mistral.ai/en/jobs	(AI+DevTools scan 2026-12-04)	no_new (Paris-only; no_match_geo for US)	N/A
+2026-12-04	W&B	https://wandb.ai/site/careers	(AI+DevTools scan 2026-12-04)	no_new (no Summer 2027 intern found; check Jan 2027)	N/A
+2026-12-04	Hugging Face	https://apply.workable.com/huggingface	(AI+DevTools scan 2026-12-04)	no_new (older/undated listings only; no confirmed Summer 2027 intern; check Jan 2027)	N/A
