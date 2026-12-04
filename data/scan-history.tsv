@@ -4664,3 +4664,28 @@ https://www.jumptrading.com/careers	2026-11-22	Jump Trading	(FAANG+BigTech+Quant
 2026-12-01	Mistral	https://jobs.lever.co/mistral	(AI+DevTools scan 2026-12-01)	no_match (Paris/London based only; no US intern; confirmed unchanged)	N/A
 2026-12-01	W&B (Weights & Biases)	https://jobs.lever.co/wandb	(AI+DevTools scan 2026-12-01; WebSearch used)	no_formal_program (acquired by CoreWeave; Lever board shows FT SWE only; no intern posting; confirmed unchanged)	N/A
 2026-12-01	Hugging Face	https://apply.workable.com/huggingface	(AI+DevTools scan 2026-12-01; WebSearch used)	no_new (FineWeb ML Research Intern US Remote appears on aggregators but Lux Capital shows original posted Nov 2024=old recurring listing; no confirmed Summer 2027 US intern; dedup_94/198 cover existing tracks; builtin/workable blocked=cannot confirm repost date; check huggingface.co/jobs)	dedup_198
+2026-12-04	Google	https://www.google.com/about/careers	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_233 BS SWE stable; job_120997883141857990=India_only_no_match_geo; no new US-eligible tracks since Dec-01)	dedup_233
+2026-12-04	Meta	https://www.metacareers.com	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_287/296 DS+DE stable; no new tracks since Dec-01)	dedup_287
+2026-12-04	Amazon	https://www.amazon.jobs	(FAANG+BigTech+Quant scan 2026-12-04)	new_find: job_10564599 "2027 Frontier AI & Robotics Internship (Undergraduate)" SF Oct-23-2026; no_match_research_depth (requires publications/deep ML research; George no_pubs; dedup_307/271/272/298/252/224 cover SWE tracks)	no_match_research_depth
+2026-12-04	Amazon	https://www.amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states	2027 Frontier AI & Robotics Internship (Undergraduate)	no_match_research_depth (BS track; Python/C++/JAX+deep ML depth required; preferred pubs at top-tier venues; George lacks research pubs; $71/hr comp; no_report; dedup_category: no_match)
+2026-12-04	Microsoft	https://careers.microsoft.com	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_246 CoreAI SWE stable; no new tracks since Dec-01)	dedup_246
+2026-12-04	Apple	https://jobs.apple.com	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (job_100436295 App Intelligence Experience=Cambridge_UK_no_match_geo; dedup_143/144/197/222 US tracks stable; Summer 2027 US SWE intern still expected Jan-Feb 2027)	dedup_144
+2026-12-04	Netflix	https://jobs.netflix.com	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_277/290 rolling through Jan 2027; same listing)	dedup_277
+2026-12-04	Uber	https://uber.com/global/en/careers	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_278/169; SWE US cycle closed Oct 2026; no new tracks)	dedup_278
+2026-12-04	Lyft	https://boards-api.greenhouse.io/v1/boards/lyft/jobs	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_304 SWE Backend $52-58/hr stable)	dedup_304
+2026-12-04	Airbnb	https://boards-api.greenhouse.io/v1/boards/airbnb/jobs	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_282 SWE Summer 2027 stable; careers.airbnb.com/positions/7453837 same listing)	dedup_282
+2026-12-04	DoorDash	https://boards-api.greenhouse.io/v1/boards/doordash/jobs	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_303 SWE Summer 2027 stable)	dedup_303
+2026-12-04	Instacart	https://boards-api.greenhouse.io/v1/boards/instacart/jobs	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (no confirmed Summer 2027 intern; check Jan 2027)	N/A
+2026-12-04	Snap	https://boards-api.greenhouse.io/v1/boards/snap/jobs	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_279 SWE stable)	dedup_279
+2026-12-04	Pinterest	https://boards-api.greenhouse.io/v1/boards/pinterest/jobs	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_286 SWE USA stable; Toronto track=no_match_geo)	dedup_286
+2026-12-04	Reddit	https://boards-api.greenhouse.io/v1/boards/reddit/jobs	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (still no live Summer 2027 SWE intern; check weekly)	N/A
+2026-12-04	Discord	https://boards-api.greenhouse.io/v1/boards/discord/jobs	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_294/295 Summer 2027 stable)	dedup_294
+2026-12-04	Spotify	https://jobs.lever.co/spotify	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (no Summer 2027 intern found; expected Feb 2027)	N/A
+2026-12-04	Palantir	https://jobs.lever.co/palantir	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_309/310 from Dec-01; Infrastructure/Prod_Infra=no_match_skills/grad; dedup_242/243 US-eligible tracks stable)	dedup_309
+2026-12-04	Two Sigma	https://careers.twosigma.com	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_245 SWE Summer 2027 stable)	dedup_245
+2026-12-04	Jane Street	https://jobs.lever.co/janestreet	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_265/266/267/268; cycle largely closed per guides)	dedup_267
+2026-12-04	Citadel	https://www.citadel.com/careers	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_228/092 stable)	dedup_228
+2026-12-04	DE Shaw	https://www.deshaw.com/careers	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_215/216/249; deadline Apr 2027; stable)	dedup_215
+2026-12-04	HRT	https://www.hudsonrivertrading.com/student-opportunities	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_221 SWE C++/Python rolling stable)	dedup_221
+2026-12-04	Jump Trading	https://jumptrading.com/careers	(FAANG+BigTech+Quant scan 2026-12-04)	no_new (dedup_266/268 Data Eng stable; dedup_266/229 SWE stable)	dedup_268
+2026-12-04	Twitch	https://job-boards.greenhouse.io/twitch	(Amazon subsidiary bonus scan)	new_find: job_8174019002 Undergrad SWE Intern Winter2027_grad=no_match_grad (George Jun 2028); Spring 2028 track reported by Extern Nov-11-2026 but job_ID unconfirmed; check greenhouse.io/twitch directly for 2028-grad listing	check_pending
