@@ -4807,3 +4807,39 @@ https://www.jumptrading.com/careers	2026-11-22	Jump Trading	(FAANG+BigTech+Quant
 2026-12-10	DE Shaw	https://www.deshaw.com/careers	(FAANG+BigTech+Quant scan 2026-12-10)	no_new (dedup_215/216/249 Systems/Quant/SWE stable; deadline Apr 2027; unchanged from Dec-07)	dedup_215
 2026-12-10	HRT	https://www.hudsonrivertrading.com/student-opportunities	(FAANG+BigTech+Quant scan 2026-12-10)	no_new (dedup_221 SWE C++/Python Summer 2027 rolling stable; unchanged from Dec-07)	dedup_221
 2026-12-10	Jump Trading	https://jumptrading.com/careers	(FAANG+BigTech+Quant scan 2026-12-10)	no_new (dedup_266/268/229 tracks stable; no new US Summer 2027 tracks since Dec-07)	dedup_268
+2026-12-10	Anthropic	https://boards-api.greenhouse.io/v1/boards/anthropic/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; WebSearch fallback: Fellows program exists dedup_280/93; no new BS-eligible Summer 2027 intern found)	dedup_280
+2026-12-10	xAI	https://boards-api.greenhouse.io/v1/boards/xai/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; Spring 2027 co-op 5252108007 dedup_no_match_timing PSU spring conflict; Summer 2027 dedup_285)	dedup_285
+2026-12-10	Character AI	https://boards-api.greenhouse.io/v1/boards/characterai/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no formal intern program found via WebSearch)	N/A
+2026-12-10	Together AI	https://boards-api.greenhouse.io/v1/boards/togetherai/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no new listings beyond dedup_276 Summer 2027)	dedup_276
+2026-12-10	Inflection AI	https://boards-api.greenhouse.io/v1/boards/inflectionai/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no Summer 2027 intern found via WebSearch)	N/A
+2026-12-10	AI21 Labs	https://boards-api.greenhouse.io/v1/boards/ai21labs/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no confirmed Summer 2027 BS-eligible intern via WebSearch)	N/A
+2026-12-10	Stability AI	https://boards-api.greenhouse.io/v1/boards/stabilityai/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no formal intern program found via WebSearch)	N/A
+2026-12-10	Scale AI	https://boards-api.greenhouse.io/v1/boards/scaleai/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; dedup_274/302/196/12 existing tracks stable; no new distinct US-eligible listings)	dedup_302
+2026-12-10	Databricks	https://boards-api.greenhouse.io/v1/boards/databricks/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; Winter 2027 8732364002 dedup_no_match_timing logged 2026-08-28; Summer 2027 dedup_292)	dedup_292
+2026-12-10	Datadog	https://boards-api.greenhouse.io/v1/boards/datadog/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; new EU listings Paris/Madrid not relevant; US Summer 2027 dedup_275)	dedup_275
+2026-12-10	Arize AI	https://boards-api.greenhouse.io/v1/boards/arizeai/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no intern postings found via WebSearch)	N/A
+2026-12-10	Weaviate	https://boards-api.greenhouse.io/v1/boards/weaviate/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; only old Summer 2025 listing found; no current intern program)	N/A
+2026-12-10	Vercel	https://job-boards.greenhouse.io/vercel/jobs/5810803004	Data Platform & Engineering Intern (Summer 2027 est)	new_match (GH 5810803004; DISTINCT from dedup_308 SWE intern; SQL/Python/ETL; CoverMe on Vercel differentiator; score 3.7/5; report 311)	report_311
+2026-12-10	GitHub	https://boards-api.greenhouse.io/v1/boards/github/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no confirmed BS-eligible Summer 2027 SWE intern via WebSearch)	N/A
+2026-12-10	GitLab	https://boards-api.greenhouse.io/v1/boards/gitlab/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no confirmed Summer 2027 intern via WebSearch)	N/A
+2026-12-10	Replit	https://boards-api.greenhouse.io/v1/boards/replit/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no new beyond dedup_260)	dedup_260
+2026-12-10	Retool	https://boards-api.greenhouse.io/v1/boards/retool/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no formal intern program found via WebSearch)	N/A
+2026-12-10	Supabase	https://boards-api.greenhouse.io/v1/boards/supabase/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no formal intern program found via WebSearch)	N/A
+2026-12-10	Render	https://boards-api.greenhouse.io/v1/boards/render/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no intern program found via WebSearch)	N/A
+2026-12-10	Sourcegraph	https://boards-api.greenhouse.io/v1/boards/sourcegraph/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no Summer 2027 intern found via WebSearch)	N/A
+2026-12-10	dbt Labs	https://boards-api.greenhouse.io/v1/boards/dbtlabsinc/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no intern program post-Fivetran merger via WebSearch)	N/A
+2026-12-10	Postman	https://boards-api.greenhouse.io/v1/boards/postman/jobs	(AI+DevTools scan 2026-12-10)	no_new (GH API blocked; no new beyond dedup_305)	dedup_305
+2026-12-10	OpenAI	https://openai.com/careers	(AI+DevTools scan 2026-12-10)	no_new (Applied Emerging Talent 2027=full-time new grad NOT internship; prior intern listings already tracked)	N/A
+2026-12-10	Cursor/Anysphere	https://jobs.ashbyhq.com/anysphere	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; WebSearch: only SDR intern found, no SWE intern)	N/A
+2026-12-10	Perplexity	https://jobs.ashbyhq.com/perplexity	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; no Summer 2027 intern posting found via WebSearch)	N/A
+2026-12-10	Cohere	https://jobs.ashbyhq.com/cohere	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; Winter 2027 dedup_no_match_timing PSU spring conflict; no Summer 2027 US listing found)	dedup_49
+2026-12-10	Adept	https://jobs.ashbyhq.com/adept	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; no listings found via WebSearch)	N/A
+2026-12-10	Modal	https://jobs.ashbyhq.com/modal	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; ML Research Intern=PhD-level only; no BS SWE intern found)	N/A
+2026-12-10	LangChain	https://jobs.ashbyhq.com/langchain	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; no intern roles currently via WebSearch)	N/A
+2026-12-10	Pinecone	https://jobs.ashbyhq.com/pinecone	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; no intern listings found via WebSearch)	N/A
+2026-12-10	Linear	https://jobs.ashbyhq.com/linear	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; no formal intern program via WebSearch)	N/A
+2026-12-10	Fly.io	https://jobs.ashbyhq.com/fly.io	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; no listings found via WebSearch)	N/A
+2026-12-10	Railway	https://jobs.ashbyhq.com/railway	(AI+DevTools scan 2026-12-10)	no_new (Ashby blocked; no listings found via WebSearch)	N/A
+2026-12-10	Mistral	https://jobs.lever.co/mistral	(AI+DevTools scan 2026-12-10)	no_new (Lever accessible; SWE intern found but Paris-based, not US; no_match_geo)	no_match_geo
+2026-12-10	W&B	https://jobs.lever.co/wandb	(AI+DevTools scan 2026-12-10)	no_new (acquired by CoreWeave; no current intern listings found via WebSearch)	N/A
+2026-12-10	Hugging Face	https://apply.workable.com/huggingface	(AI+DevTools scan 2026-12-10)	no_new (Workable blocked; prior listings dedup_50/66/94/198; no new Summer 2027 found via WebSearch)	dedup_198
