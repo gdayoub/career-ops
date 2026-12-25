@@ -4970,3 +4970,7 @@ https://www.jumptrading.com/careers	2026-11-22	Jump Trading	(FAANG+BigTech+Quant
 2026-12-22	Cursor/Anysphere	https://cursor.com/careers	(AI+DevTools scan 2026-12-22)	no_new (SDR intern only, not applicable)
 2026-12-22	Perplexity/Cohere/Modal/Pinecone/LangChain	websearch	(AI+DevTools scan 2026-12-22)	no_new (Cohere Winter 2027 only; none summer 2027)
 2026-12-22	OpenAI/Linear/Fly/Railway/Mistral/W&B/HF/Adept	websearch	(AI+DevTools scan 2026-12-22)	no_new (no new intern postings surfaced)
+2026-12-25	Google/Meta/Amazon/Microsoft/Apple	websearch	(FAANG+BigTech+Quant scan 2026-12-25)	no_new (dedup_233/234/212/273/291; 287/320; 224/298/307/271/272/252; 246; 315/197/144/143)
+2026-12-25	Netflix/Uber/Spotify/Palantir	websearch	(FAANG+BigTech+Quant scan 2026-12-25)	no_new (dedup_290 Netflix rolling thru Jan 1 2027; Palantir 242/243/244/301; no Uber/Spotify new)
+2026-12-25	Quant (TwoSigma/DEShaw/HRT/Jump/JS/Citadel)	websearch	(FAANG+BigTech+Quant scan 2026-12-25)	no_new (dedup_245/215/216/249/221/266-269/228)
+2026-12-25	Lyft/Airbnb/DoorDash/Instacart/Snap/Pinterest/Reddit/Discord	https://boards-api.greenhouse.io	(FAANG+BigTech+Quant scan 2026-12-25)	blocked (boards-api.greenhouse.io not in session network allowlist; not scanned)
